@@ -2,7 +2,7 @@
 
 # Week 2
 > [!NOTE] 
-> ### On Blog docs!
+> On Blog docs:
 > Use videos to show interactive parts!! Don't say "then the light blinked" and not show the light blinking :(
 
 ## Writing Arduino code!
