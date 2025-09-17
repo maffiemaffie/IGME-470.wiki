@@ -66,6 +66,9 @@ The last band denotes tolerance:
 # Week 3
 
 # Week 4
+Week 4 is all about sound!
+
+
 
 # Week 5
 
