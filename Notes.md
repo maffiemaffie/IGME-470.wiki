@@ -85,6 +85,14 @@ But the Arduino can't make noise by itself..
 A piezo (or piezoelectric speaker) uses the piezoelectric effect to create audible tones. Some piezos are polarized, but not all. Piezos can also be used in reverse, to detect sound/vibration rather than produce it.
 
 # Week 5
+## Delays and `millis()`
+So far, we've been using `delay()` to control time. However, this pauses execution, which isn't always what we want. We can use a different function `millis()` to get the time since the program began without stopping execution.
+
+> [!WARNING]
+> `millis()` will overflow back to zero after about 50 days.
+
+## New Part: Tilt Sensor
+Tilt switches help determine the orientation of something. Accelerometers are a type of tilt sensor that gives out much more information. If you just want to know if something is up or down, a tilt switch works great!
 
 # Week 6
 
