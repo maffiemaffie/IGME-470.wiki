@@ -68,7 +68,21 @@ The last band denotes tolerance:
 # Week 4
 Week 4 is all about sound!
 
+To create sound, we can fake analog output again with pulse width modulation. However, instead of changing the duty-cycle to fake less voltage, we'll change the period to fake frequency!
 
+> [!TIP]
+> #### tone(pin, frequency, duration)
+> We can play audio tones using the `tone()` function.
+> `tone(9, 440, 500)` tells the Arduino to play a 440 hz tone on pin 9 for 500 ms.
+>
+> #### noTone()
+> We can stop audio tones using the `noTone()` function.
+> `noTone()` tells the Arduino to stop playing a tone, if one is playing.
+
+But the Arduino can't make noise by itself..
+
+## Introducing the piezo!
+A piezo (or piezoelectric speaker) uses the piezoelectric effect to create audible tones. Some piezos are polarized, but not all. Piezos can also be used in reverse, to detect sound/vibration rather than produce it.
 
 # Week 5
 
