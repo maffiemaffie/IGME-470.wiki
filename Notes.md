@@ -94,6 +94,15 @@ So far, we've been using `delay()` to control time. However, this pauses executi
 ## New Part: Tilt Sensor
 Tilt switches help determine the orientation of something. Accelerometers are a type of tilt sensor that gives out much more information. If you just want to know if something is up or down, a tilt switch works great!
 
+## Motors
+Motors spin when the electrical energy is converted into a magnetic field. This magnetic field causes the motor to turn. However, in the same way, motors can also be used to convert motion back into electrical energy. Moving things takes a lot of energy, so a 9V battery is a must! Motors have an optimal operating voltage and will work from -50% to +50% of that voltage.
+
+## Transistors
+A transistor is an electronic switch. It's like a lever or a button but it uses an electrical signal to open and close the switch instead of a physical action. Transistors have a source, a gate, and a drain. The source is the source of power from the arduino, the gate controls if it gets through or not, and the drain is where the power flows out to the motor or other component.
+
+> [!WARNING]
+> When you stop powering a motor, it will continue to spin to a stop. This spinning will generate power that feeds back into the arduino. We can use a diode to prevent energy from traveling back through.
+
 # Week 6
 
 # Week 7
