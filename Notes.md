@@ -88,7 +88,7 @@ A piezo (or piezoelectric speaker) uses the piezoelectric effect to create audib
 ## Delays and `millis()`
 So far, we've been using `delay()` to control time. However, this pauses execution, which isn't always what we want. We can use a different function `millis()` to get the time since the program began without stopping execution.
 
-> [!WARNING]
+> [!CAUTION]
 > `millis()` will overflow back to zero after about 50 days.
 
 ## New Part: Tilt Sensor
@@ -104,6 +104,32 @@ A transistor is an electronic switch. It's like a lever or a button but it uses 
 > When you stop powering a motor, it will continue to spin to a stop. This spinning will generate power that feeds back into the arduino. We can use a diode to prevent energy from traveling back through.
 
 # Week 6
+Week 6 is all about integrated circuits!
+
+Integrated circuits are small compact circuits that are mass-produced so you don't have to create your own huge breadboard circuits. With integrated circuits we can create more complicated projects! Integrated circuits are like the electrical version of programming libraries. This week we'll be using H-bridges in LCD displays.
+
+Logic chips are the simplest ICs. They represent logic gates, buffers, counters, latches, and other functions. 
+
+The first IC that we will use is a H-bridge. An H-bridge allows you to control the polarity of the voltage applied. 
+
+> [!TIP]
+> We could construct an H-bridge using discrete components, but it would probably take an entire second breadboard!
+
+> [!TIP]
+> When in doubt about how to hook up an IC, always consult the spec sheet!
+
+## LCD Displays (Liquid Crystal Displays Displays)
+When the crystals are angled the right way, light can pass through. The special crystals are polarized such that when electricity is applied, they orient one way or the other. 
+
+> [!TIP]
+> LCD displays have a lot of pins for many different uses, but not all of them are necessary. Always consult the spec sheet to see what abilities you need for your project.
+
+> [!WARNING]
+> A schematic may group the IC pins by what they do, rather than ordering them as they appear on the real IC. Always make sure you're really connecting each pin to the right LCD pins!
+
+> [!TIP]
+> We can use the LiquidCrystal library to avoid having to get too in the weeds with the commands!
+
 
 # Week 7
 
