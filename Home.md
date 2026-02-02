@@ -1,10 +1,10 @@
 Welcome to the IGME-470 wiki!
 
 ## Projects
-- [[Plant Problem|i-dont-exist-yet-but-i-will!!]]
-- [[Alternative Controller|i-dont-exist-yet-but-i-will!!]]
-- [[Art Meets Engineering|i-dont-exist-yet-but-i-will!!]]
-- [[You or a Friend's Problem|i-dont-exist-yet-but-i-will!!]]
+- [Plant Problem](https://github.com/maffiemaffie/IGME-470/tree/main/Depressed%20Plant)
+- [Alternative Controller](https://github.com/maffiemaffie/IGME-470/tree/main/Super%20Duper%20Salt%20Shaker%20Pro)
+- [Art Meets Engineering](https://github.com/maffiemaffie/IGME-470/tree/main/Digital%20Graffiti)
+- [You or a Friend's Problem](https://github.com/maffiemaffie/IGME-470/tree/main/Meds%20Tracker)
 
 ## Notes
 - [[Week 1|notes#week-1]]
